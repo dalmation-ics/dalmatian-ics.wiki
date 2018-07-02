@@ -16,4 +16,4 @@ In the text area, provide:
 * Actual Behavior
 * the steps to reproduce the problem
 
-# The `steps to reproduce the problem` is important, as it helps us see the problem and gives us information about what the source might be.
+## The `steps to reproduce the problem` is important, as it helps us see the problem and gives us information about what the source might be.
