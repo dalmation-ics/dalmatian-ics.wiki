@@ -10,9 +10,10 @@ On the issue tracker page, you can view existing bugs and tasks being worked on.
 Press the "New Issue" button. As of June 2018, it's a green button in the top right corner.
 
 ## 4) Fill out the issue form
-Provide a title such as `Suite viewer doesn't display ICS 213 title correctly`
+Provide a title with app version number such as `Suite viewer doesn't display ICS 213 title correctly on 1-2-3`
 In the text area, provide:
-* a description of the problem
+* Expected Behavior
+* Actual Behavior
 * the steps to reproduce the problem
 
 # The `steps to reproduce the problem` is important, as it helps us see the problem and gives us information about what the source might be.
